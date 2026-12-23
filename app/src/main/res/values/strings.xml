@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">MOMENTRA</string>
+    <string name="tagline">Turn moments into stories</string>
+    <string name="version_label">Version 0.1.0</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Studio</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_exports">Exports</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home / Import -->
+    <string name="cta_new_moment">New Moment</string>
+    <string name="cta_import_video">Import Video</string>
+    <string name="cta_import_first">Import your first video</string>
+    <string name="empty_home_title">No stories cut yet</string>
+    <string name="empty_home_subtitle">Import a video up to 10 minutes to detect hooks, build Complete-Story or Open-Loop clips, and style animated captions.</string>
+    <string name="ai_status_online">AI Ready • App Check</string>
+    <string name="ai_status_offline">Local Mode • Offline</string>
+    <string name="recent_projects_title">Recent Projects</string>
+    <string name="saved_exports_title">Exports</string>
+    <string name="open_manual_editor">Open Local Editor</string>
+    <string name="ai_privacy_notice">Free-tier AI analysis processes compressed audio chunks and sparse thumbnails via Firebase AI Logic. Avoid uploading sensitive private recordings.</string>
+
+    <!-- Analysis -->
+    <string name="analysis_title">Analyzing Story Beats</string>
+    <string name="analysis_cancel">Cancel Analysis</string>
+    <string name="analysis_retry">Retry Remaining</string>
+
+    <!-- Editor -->
+    <string name="editor_export">Export</string>
+    <string name="tab_timeline">Timeline</string>
+    <string name="tab_captions">Captions</string>
+    <string name="tab_style">Style</string>
+    <string name="tab_crop">Crop &amp; Ratio</string>
+    <string name="tab_clips">Clips</string>
+
+    <!-- Export -->
+    <string name="export_title">Export Video</string>
+    <string name="export_start">Render MP4</string>
+    <string name="export_cancel">Cancel Render</string>
+    <string name="export_share">Share</string>
+    <string name="export_play">Play</string>
+    <string name="export_done_title">Saved to Movies/MOMENTRA</string>
+    <string name="export_history_empty">Exported clips appear here with resolution, frame rate, and quick sharing.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Studio Settings</string>
+    <string name="clear_cache">Clear Temp Cache</string>
+    <string name="cache_cleared">Temporary chunks and staging files cleared.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "MOMENTRA",
+  "description": "Turn moments into stories — AI-powered video auto-clipping, hybrid animated captions, and local Media3 editing studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

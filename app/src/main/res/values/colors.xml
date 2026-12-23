@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="carbon_dark">#FF090A0D</color>
+    <color name="surface_secondary">#FF101217</color>
+    <color name="charcoal_surface">#FF171A21</color>
+    <color name="signal_coral">#FFFF6B61</color>
+    <color name="soft_coral">#FFFF887F</color>
+    <color name="crisp_white">#FFF5F5F7</color>
+    <color name="cool_zinc">#FFA0A4AE</color>
+    <color name="muted_slate">#FF686D78</color>
+    <color name="status_emerald">#FF34D399</color>
+</resources>
